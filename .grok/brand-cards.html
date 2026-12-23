@@ -1,0 +1,117 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<style>
+  @font-face {
+    font-family: Narrow;
+    src: url("file:///usr/share/fonts/truetype/liberation/LiberationSansNarrow-Bold.ttf") format("truetype");
+    font-weight: 700;
+  }
+  @font-face {
+    font-family: NarrowR;
+    src: url("file:///usr/share/fonts/truetype/liberation/LiberationSansNarrow-Regular.ttf") format("truetype");
+    font-weight: 400;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: #111; }
+  .og, .xb {
+    position: relative;
+    overflow: hidden;
+    background: #14181c;
+    color: #f1ece3;
+    font-family: Narrow, "Liberation Sans Narrow", sans-serif;
+  }
+  .og { width: 1200px; height: 630px; }
+  .xb { width: 1200px; height: 264px; margin-top: 24px; }
+  img.bg { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+  .og img.bg { object-position: 62% 42%; }
+  .xb img.bg { object-position: 78% 48%; }
+  .og .veil {
+    position: absolute; inset: 0;
+    background:
+      linear-gradient(180deg, rgba(20,24,28,.35), rgba(20,24,28,.15) 30%, rgba(20,24,28,.55)),
+      radial-gradient(ellipse at center, rgba(20,24,28,.18), rgba(20,24,28,.62) 78%);
+  }
+  .xb .veil {
+    position: absolute; inset: 0;
+    background: linear-gradient(90deg, rgba(20,24,28,.92) 0%, rgba(20,24,28,.72) 28%, rgba(20,24,28,.18) 58%, rgba(20,24,28,.05) 100%);
+  }
+  .og .lock {
+    position: absolute;
+    left: 0; right: 0; top: 50%;
+    transform: translateY(-52%);
+    text-align: center;
+  }
+  .og .kicker {
+    font-family: NarrowR, sans-serif;
+    letter-spacing: .42em;
+    font-size: 15px;
+    color: #c5cdd3;
+    margin-bottom: 18px;
+  }
+  .og h1 {
+    font-size: 108px;
+    font-weight: 700;
+    letter-spacing: .08em;
+    line-height: .86;
+  }
+  .og .rule {
+    width: 92px; height: 3px; margin: 18px auto 16px;
+    background: #8aa0ad;
+  }
+  .og .sub {
+    font-size: 42px;
+    letter-spacing: .62em;
+    padding-left: .62em;
+    line-height: 1;
+  }
+  .xb .lock {
+    position: absolute;
+    left: 56px;
+    top: 34px;
+    width: 520px;
+  }
+  .xb .kicker {
+    font-family: NarrowR, sans-serif;
+    letter-spacing: .34em;
+    font-size: 12px;
+    color: #c5cdd3;
+    margin-bottom: 8px;
+  }
+  .xb h1 {
+    font-size: 64px;
+    font-weight: 700;
+    letter-spacing: .06em;
+    line-height: .86;
+  }
+  .xb .row { display: flex; align-items: center; gap: 16px; margin-top: 10px; }
+  .xb .rule { width: 48px; height: 3px; background: #8aa0ad; }
+  .xb .sub { font-size: 22px; letter-spacing: .46em; }
+</style>
+</head>
+<body>
+  <section class="og" id="og">
+    <img class="bg" src="file:///workspace/public/images/mining.jpg" alt="" />
+    <div class="veil"></div>
+    <div class="lock">
+      <div class="kicker">PUNE · EST. 1988</div>
+      <h1>POWERAID</h1>
+      <div class="rule"></div>
+      <div class="sub">INDIA</div>
+    </div>
+  </section>
+  <section class="xb" id="xb">
+    <img class="bg" src="file:///workspace/public/images/hero.jpg" alt="" />
+    <div class="veil"></div>
+    <div class="lock">
+      <div class="kicker">CONVEYOR BELT CLEANING</div>
+      <h1>POWERAID</h1>
+      <div class="row">
+        <div class="rule"></div>
+        <div class="sub">INDIA</div>
+      </div>
+    </div>
+  </section>
+</body>
+</html>

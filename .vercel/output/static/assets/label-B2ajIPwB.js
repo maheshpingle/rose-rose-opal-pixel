@@ -1,0 +1,1 @@
+import{i as e,l as t}from"./index-BysRjGKp.js";var n=t();function r({className:t,...r}){return(0,n.jsx)(`label`,{className:e(`mb-1.5 block text-sm font-medium text-fg`,t),...r})}export{r as t};

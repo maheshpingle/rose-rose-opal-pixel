@@ -1,0 +1,38 @@
+{
+  "url": "http://127.0.0.1:8081/",
+  "viewports": {
+    "desktop": {
+      "width": 1280,
+      "height": 800,
+      "status": 200,
+      "title": "Poweraid India",
+      "hasCanvas": false,
+      "bodyTextLen": 3837,
+      "bodyTextHash": "d73e826c335b4a4d2ca8ab0f573e12914ba3eb73a11876526144cd47174d37fb",
+      "bodyTextPrefix": "Skip to content POWERAID INDIA PVT LTD Products Applications Siz",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built.png"
+    },
+    "mobile": {
+      "width": 390,
+      "height": 844,
+      "status": 200,
+      "title": "Poweraid India",
+      "hasCanvas": false,
+      "bodyTextLen": 3778,
+      "bodyTextHash": "06760b1221c183f9031ccd86da2fd8cfe7d718e9f7f2869acd30487716b001b5",
+      "bodyTextPrefix": "Skip to content POWERAID INDIA PVT LTD CONVEYOR BELT CLEANING · ",
+      "horizontalOverflow": false,
+      "consoleErrors": [],
+      "pageErrors": [],
+      "screenshot": "/workspace/screenshots/app-builder-built-mobile.png"
+    }
+  },
+  "brandWarnings": [],
+  "authWarnings": [],
+  "verdictFile": "/workspace/screenshots/app-builder-built.json",
+  "divergesFromBaseline": false,
+  "baselineReasons": []
+}
